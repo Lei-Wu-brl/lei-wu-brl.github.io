@@ -1,197 +1,282 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Lei Wu | SoftBioX</title>
-  <meta name="description" content="Dr Lei Wu, University of Bristol. Research connecting soft materials and mechanics with soft robotics, biohybrid systems and biomedical engineering.">
-  <style>
-    :root { color-scheme: light; --ink:#183247; --accent:#146b70; }
-    * { box-sizing: border-box; }
-    html { scroll-padding-top: 7rem; }
-    body { font-family: system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif; margin:0; line-height:1.7; color:var(--ink); background:#fff; }
-    a { color:var(--accent); text-underline-offset: .2em; overflow-wrap:anywhere; }
-    a:hover { text-decoration-thickness:2px; }
-    a:focus-visible { outline:3px solid var(--accent); outline-offset:4px; }
-    header { background:#fff; padding:1rem max(1.25rem, calc((100% - 1000px)/2)); position:sticky; top:0; z-index:2; display:flex; justify-content:space-between; align-items:center; gap:1rem; border-bottom:1px solid #dce5e9; }
-    .brand { text-decoration:none; color:var(--ink); white-space:nowrap; }
-    nav { display:flex; flex-wrap:wrap; gap:.5rem 1.2rem; }
-    nav a { text-decoration:none; font-size:.94rem; }
-    nav a:hover { text-decoration:underline; }
-    section { padding:3rem 1.5rem; max-width:1000px; margin:auto; }
-    h1,h2,h3 { line-height:1.25; }
-    h1,h2 { margin-top:0; }
-    h2 { font-size:1.65rem; }
-    h3 { font-size:1.12rem; }
-    .hero { max-width:none; background:#eef3f7; text-align:center; padding:4.5rem 1.5rem; }
-    .hero h1 { font-size:clamp(2.3rem,6vw,3.5rem); margin-bottom:.5rem; letter-spacing:-.04em; }
-    .hero p { max-width:680px; margin:1rem auto; }
-    .eyebrow { text-transform:uppercase; letter-spacing:.16em; font-size:.8rem; font-weight:700; color:var(--accent); }
-    .links { display:flex; justify-content:center; flex-wrap:wrap; gap:.75rem 1.5rem; }
-    .cards { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
-    .card { background:#f4f7f8; padding:1.3rem; border-radius:8px; border-top:3px solid #a8c8cb; }
-    .card h3 { margin-top:0; }
-    .card p { margin-bottom:0; }
-    .chinese-name { font-size:.48em; font-weight:400; letter-spacing:0; vertical-align:middle; color:#526574; }
-    .research-statement { font-size:clamp(1.3rem,3vw,1.8rem); font-weight:600; line-height:1.35; }
-    .affiliation { color:#526574; font-size:.95rem; }
-    .research-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; margin-top:1.5rem; }
-    .research-grid h3 { margin-top:1rem; }
-    .card p + p { margin-top:1rem; }
-    .highlight { display:flex; flex-direction:column; }
-    .highlight .eyebrow { margin:0 0 1rem; font-size:.72rem; }
-    .highlight a { margin-top:auto; padding-top:1rem; font-weight:600; }
-    .highlight p { margin:0 0 1rem; }
-    .background-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2rem; }
-    .experience dt { font-weight:650; }
-    .experience dd { margin:.25rem 0 1.25rem; color:#526574; }
-    #research,#background,#honours { border-top:1px solid #dce5e9; }
-    .year { margin-top:2rem; color:var(--accent); }
-    .publications { padding-left:1.5rem; }
-    .publications li { padding:.8rem 0 1rem .35rem; border-bottom:1px solid #e4eaed; }
-    .paper-title { display:block; font-weight:650; text-decoration:none; color:var(--ink); line-height:1.5; margin:.25rem 0; }
-    .paper-title:hover { color:var(--accent); text-decoration:underline; }
-    .authors,.note { color:#526574; font-size:.9rem; }
-    .note { display:block; }
-    #contact { border-top:1px solid #dce5e9; }
-    footer { background:#f4f7f8; padding:1.5rem; text-align:center; font-size:.9rem; color:#526574; }
-    .skip { position:absolute; left:1rem; top:-10rem; padding:.5rem 1rem; background:white; z-index:5; }
-    .skip:focus { top:1rem; }
-    @media(max-width:800px) { header { position:static; flex-direction:column; align-items:flex-start; padding:1rem 1.25rem; } nav { gap:.5rem 1rem; } section { padding:2.5rem 1.25rem; } .hero { padding:3rem 1.25rem; } .cards,.research-grid,.background-grid { grid-template-columns:1fr; } html { scroll-padding-top:1rem; } }
-    @media print { header, .skip { display:none; } section,.hero { padding:1rem 0; } .card,li { break-inside:avoid; } }
-  </style>
+  <title>Lei Wu | SoftBioX — Soft Materials and Biohybrid Robotics for Functional Restoration</title>
+  <meta name="description" content="Lei Wu, University of Bristol. Soft Materials and Biohybrid Robotics for Functional Restoration. Research on artificial muscles, force transmission and models of human tissue function.">
+  <link rel="canonical" href="https://www.softbiox.org/">
+  <meta property="og:title" content="Lei Wu | Soft Materials and Biohybrid Robotics for Functional Restoration">
+  <meta property="og:description" content="Explore my research at SoftBioX, from hydrogel actuators and engineered muscle to robotic joints and devices that support human tissues.">
+  <meta property="og:url" content="https://www.softbiox.org/">
+  <meta property="og:type" content="profile">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="stylesheet" href="style.css">
+  <script src="publications.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
 <header>
-  <a class="brand" href="#main"><strong>SoftBioX</strong> · Lei Wu</a>
-  <nav aria-label="Main navigation">
-    <a href="#about">About</a>
-    <a href="#research">Research</a>
-    <a href="#highlights">Selected work</a>
-    <a href="#publications">Publications</a>
-    <a href="#background">Background</a>
-    <a href="#honours">Honours</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <div class="wrap bar">
+    <a class="brand" href="#main" aria-label="SoftBioX, Lei Wu home">
+      <svg width="43" height="36" viewBox="0 0 48 40" aria-hidden="true" fill="none" stroke-width="2.2" stroke-linecap="round">
+        <g stroke="#087773"><path d="M2 33C17 33 25 6 46 6"/><path d="M2 28C19 28 24 11 46 11"/><path d="M2 23C18 23 29 16 46 16"/></g>
+        <g stroke="#102d42"><path d="M2 6C22 6 26 33 46 33"/><path d="M2 11C20 11 28 28 46 28"/><path d="M2 16C17 16 31 23 46 23"/></g>
+      </svg>SoftBio<span>X</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#research">Research</a>
+      <a href="#highlights" aria-label="Selected work"><span>Selected work</span><span class="short-label">Work</span></a>
+      <a href="#publications">Publications</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
 </header>
-
 <main id="main">
-<section class="hero" aria-labelledby="intro-title">
-  <p class="eyebrow">SoftBioX · Personal research website</p>
-  <h1 id="intro-title">Lei Wu <span class="chinese-name" lang="zh">伍磊</span></h1>
-  <p><strong>Research Associate · University of Bristol</strong></p>
-  <p class="research-statement">From soft material mechanics to robotic and biomedical systems.</p>
-  <p>I study how material composition, structure and interfaces govern deformation, actuation and interaction with biological tissues.</p>
-  <p class="affiliation">SoftLab · Bristol Robotics Laboratory</p>
-  <div class="links"><a href="https://research-information.bris.ac.uk/en/persons/lei-wu/">University of Bristol profile</a><a href="https://uk.linkedin.com/in/lei-wu-a367b21a4">LinkedIn</a><a href="#research">Research interests</a><a href="#publications">Publications</a><a href="https://scholar.google.com/citations?user=TrzvK3gAAAAJ&amp;hl=en">Google Scholar</a></div>
-</section>
-<section id="about">
-  <p class="eyebrow">About</p>
-  <h2>Soft-matter mechanics for robotic and biomedical systems</h2>
-  <p>I am a Research Associate in the School of Engineering Mathematics and Technology at the University of Bristol, based in SoftLab at the Bristol Robotics Laboratory and working with Professor Jonathan Rossiter.</p>
-  <p>My research combines solid mechanics, polymer chemistry, robotics and biomedical engineering. My early work focused on hydrogel composites and dielectric elastomers. During my PhD at UCL, I developed photoresponsive polyurethane systems and nanofibre scaffolds for soft and biohybrid actuation. Subsequent medical-engineering research connected these material capabilities with soft-device fabrication and evaluation.</p>
-  <p>At Bristol, I develop highly entangled hydrogels, artificial muscles and tissue-mimetic systems. I investigate how composition, architecture and interfaces determine mechanical behaviour, and how those relationships can guide reliable actuation and biomedical device design.</p>
-  <p>SoftBioX is my personal research website, bringing together my research interests, publications and academic background.</p>
-</section>
+  <section class="hero" aria-labelledby="intro-title">
+    <div class="wrap hero-grid">
+      <div class="intro">
+        <div class="identity"><strong>Lei Wu <span lang="zh">伍磊</span></strong><span>Research Associate · University of Bristol</span></div>
+        <h1 id="intro-title">Soft Materials and <span>Biohybrid Robotics for</span> <em>Functional Restoration</em></h1>
+        <p>I study how soft materials and engineered muscle generate and transmit force. I measure how much work they can do over repeated use and design devices to support functions such as joint movement and continence.</p>
+        <div class="actions">
+          <a class="primary" href="#research">Explore my research</a>
+          <a class="secondary" href="Lei-Wu-Research-Profile.pdf" download>
+            <svg width="18" height="20" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 1.5h9L17 7v13.5H3zM11.5 2v5.5h5M6 12h8m-8 4h6"/></svg>
+            Research profile (PDF)
+          </a>
+        </div>
+      </div>
+      <figure>
+        <img width="600" height="478" src="joint.svg" alt="Engineered muscle spans two hinged robotic arms. A compliant tendon connects it to the arm that moves when the muscle contracts.">
+        <figcaption>Research concept · A muscle-driven robotic joint</figcaption>
+      </figure>
+    </div>
+  </section>
 
-<section id="research">
-  <p class="eyebrow">Research</p>
-  <h2>Three connected research directions</h2>
-  <p>My approach links a physical question to a material or structural strategy, then tests the connection through experiments and device demonstrations.</p>
-  <div class="research-grid">
-    <article class="card"><span class="eyebrow">01 · Materials &amp; mechanics</span><h3>Soft materials and interfaces</h3><p>How can soft materials sustain large deformation while retaining strength and reliable interfaces?</p><p>I study hydrogels, elastomers and their composites, connecting material architecture with mechanical behaviour, bonding and cyclic durability.</p></article>
-    <article class="card"><span class="eyebrow">02 · Actuation</span><h3>Soft and biohybrid robotics</h3><p>How can material response and living muscle generate controlled motion?</p><p>My work explores soft hydraulic actuators, photoresponsive polymers and engineered skeletal muscle systems, linking structure and stimulus to actuation.</p></article>
-    <article class="card"><span class="eyebrow">03 · Biomedical engineering</span><h3>Devices and tissue interaction</h3><p>How can soft systems reproduce or interact with the mechanics of biological tissues?</p><p>I work on compliant medical devices and tissue models, with an interest in quantifying the relationship between material properties, anatomical structure and device performance.</p></article>
-  </div>
-</section>
+  <section id="research" class="wrap block" aria-labelledby="research-title">
+    <div class="section-top">
+      <div>
+        <p class="kicker">Research programme</p>
+        <h2 id="research-title">From force to function</h2>
+      </div>
+      <p>My long-term goal is to help people stay independent when disease, injury or ageing makes everyday activities more difficult.</p>
+    </div>
+    <div class="themes">
+      <article id="materials">
+        <svg class="icon" width="54" height="44" viewBox="0 0 54 44" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path d="M3 14L26 3L50 14L27 25ZM3 14v16l24 11 23-11V14M27 25v16M3 22l24 11 23-11M15 9l23 11v16M38 9L15 20v16"/>
+          <path d="M3 14L26 3L50 14L27 25Z" fill="currentColor" fill-opacity=".12"/>
+        </svg>
+        <h3>Soft Materials and Artificial Muscles</h3>
+        <p class="question">How much work can an artificial muscle deliver as the load changes over repeated cycles?</p>
+        <p>I developed light-responsive polyurethane–urea (PUU) elastomers and 3D-printed actuators made from highly entangled hydrogels (HEHG). At the EPSRC VIVO Hub, I study electroactive gels for artificial muscles and wearable sensors.</p>
+        <a href="#publications-materials">Papers on soft materials</a>
+      </article>
+      <article id="biohybrid">
+        <svg class="icon" width="54" height="44" viewBox="0 0 54 44" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true">
+          <path d="M1 17C13 17 15 6 27 6S42 17 53 17M1 27C13 27 15 38 27 38S42 27 53 27M1 20C13 20 15 12 27 12S42 20 53 20M1 24C13 24 15 32 27 32S42 24 53 24M1 22H53"/>
+          <path d="M7 20C20 19 35 15 48 20M7 24C20 25 35 29 48 24" opacity=".65"/>
+        </svg>
+        <h3>Biohybrid Actuation and Force Transmission</h3>
+        <p class="question">How much of the work a muscle produces reaches a robotic joint?</p>
+        <p>In MyoHybrid, we combined aligned polymer nanofibres with living skeletal muscle. I next plan to test whether fibre orientation and tendon stiffness can predict the work a joint does against a load when muscle mass is held constant.</p>
+        <a href="#publications-biohybrid">Papers on biohybrid systems</a>
+      </article>
+      <article id="devices">
+        <svg class="icon" width="54" height="44" viewBox="0 0 54 44" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true">
+          <path d="M16 31L3 10Q2 5 7 4Q10 3 12 6L25 22M32 25L45 15Q50 12 52 17Q53 20 50 23L35 34"/>
+          <circle cx="25" cy="31" r="10" fill="currentColor" fill-opacity=".09"/><circle cx="25" cy="31" r="4"/>
+          <path d="M19 4Q31 0 42 10" stroke-dasharray="3 3"/>
+        </svg>
+        <h3>Functional Devices and Robotic Models</h3>
+        <p class="question">How can we measure the support a device provides while preserving movement or flow?</p>
+        <p>I study joint stability, urethral support and airway patency using robotic models and soft devices. I am developing 3D-printed hydrogel tissue phantoms to test how devices interact with the walls of hollow organs.</p>
+        <a href="#publications-devices">Papers on devices and models</a>
+      </article>
+    </div>
+  </section>
 
-<section id="highlights">
-  <p class="eyebrow">Selected work</p>
-  <h2>Research highlights</h2>
-  <p>Selected studies in hydrogel actuation, biohybrid systems and biomedical soft robotics.</p>
-  <div class="cards">
-    <article class="card highlight"><p class="eyebrow">Hydrogels · IEEE RoboSoft 2026</p><h3>Printed hydrogels for hydraulic actuation</h3><p>Using highly entangled hydrogels and 3D printing to develop soft hydraulic actuators, connecting material mechanics with force generation and response.</p><a href="https://doi.org/10.1109/RoboSoft67810.2026.11522912">Read the actuator study <span aria-hidden="true">↗</span></a></article>
-    <article class="card highlight"><p class="eyebrow">Biohybrids · Interface Focus 2026</p><h3>Responsive fibres and living muscle</h3><p>Combining photoresponsive elastomer nanofibres with skeletal muscle to investigate how an engineered material environment can support biohybrid actuation.</p><a href="https://doi.org/10.1098/rsfs.2025.0053">Read the biohybrid study <span aria-hidden="true">↗</span></a></article>
-    <article class="card highlight"><p class="eyebrow">Medical devices · Advanced Functional Materials</p><h3>Programmable materials for a laryngeal stent</h3><p>Developing an interpenetrating elastomer network composite for a bespoke paediatric laryngeal stent, linking material design with a specific reconstructive need.</p><a href="https://doi.org/10.1002/adfm.202513861">Read the stent study <span aria-hidden="true">↗</span></a></article>
-    <article class="card highlight"><p class="eyebrow">Medical robotics · IEEE RoboSoft 2026</p><h3>Soft robotic support and simulation</h3><p>A soft robotic concept and simulator for studying female stress urinary incontinence, using a controlled experimental platform to investigate device function.</p><a href="https://doi.org/10.1109/RoboSoft67810.2026.11522823">Read the simulator study <span aria-hidden="true">↗</span></a></article>
-  </div>
-</section>
+  <section id="highlights" class="band" aria-labelledby="highlights-title">
+    <div class="wrap block work">
+      <div>
+        <p class="kicker">Selected work</p>
+        <h2 id="highlights-title">What we measured</h2>
+        <p>A hydrogel can form the wall of an actuator or mimic cartilage in a shoulder. Each role calls for a different test. How much force can the actuator exert? How freely can the joint turn without slipping out of place?</p>
+      </div>
+      <div class="studies">
+        <article id="hydraulic-actuator">
+          <p class="source">IEEE RoboSoft · 2026</p>
+          <h3>Force from a printed hydrogel</h3>
+          <p>We 3D-printed a hydraulic actuator from a highly entangled hydrogel. It produced a blocking force of 4.0 N at approximately 30 kPa. In a separate bending test, it reached 20° in about one second.</p>
+          <a href="https://doi.org/10.1109/RoboSoft67810.2026.11522912">Hydraulic actuator paper</a>
+        </article>
+        <article id="myohybrid">
+          <p class="source">Interface Focus · 2026</p>
+          <h3>Guiding muscle fibres with light-responsive polymers</h3>
+          <p>In MyoHybrid, aligned polyurethane nanofibres guided the growth of skeletal muscle fibres. We then used light to trigger contractions in the aligned muscle fibres.</p>
+          <a href="https://doi.org/10.1098/rsfs.2025.0053">MyoHybrid paper</a>
+        </article>
+        <article id="shoulder">
+          <p class="source">Nature Communications · 2026</p>
+          <h3>A stable shoulder that turns freely</h3>
+          <p>We lined a robotic shoulder socket with highly entangled hydrogel to mimic cartilage. Suction helped keep the joint centred while the lubricated surface allowed it to rotate with little friction.</p>
+          <a href="https://doi.org/10.1038/s41467-026-80347-5">Robotic shoulder paper</a>
+        </article>
+        <article id="continence">
+          <p class="source">Device · Accepted</p>
+          <h3>Measuring the effect of an active continence sling</h3>
+          <p>We built an adjustable soft sling and a modular benchtop simulator for stress urinary incontinence. By varying support beneath the urethra and measuring bladder pressure and leakage, we could test the sling under controlled loads.</p>
+          <a href="https://data.bris.ac.uk/data/dataset/lwifc2gk8wm1ybxxfnc2wgm3">Active sling research data</a>
+          <a href="https://doi.org/10.1109/RoboSoft67810.2026.11522823">Related RoboSoft paper</a>
+        </article>
+        <article id="airway">
+          <p class="source">Advanced Functional Materials · 2026</p>
+          <h3>Supporting a reconstructed airway</h3>
+          <p>We combined a polyurethane scaffold with soft silicone to make a laryngeal stent tailored to one infant’s airway. It provided support for six weeks after reconstruction, until the clinical team removed it.</p>
+          <a href="https://doi.org/10.1002/adfm.202513861">Laryngeal stent paper</a>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section id="publications" class="wrap block" aria-labelledby="pub-title">
+    <span class="filter-anchor" id="publications-materials"></span>
+    <span class="filter-anchor" id="publications-biohybrid"></span>
+    <span class="filter-anchor" id="publications-devices"></span>
+    <div class="pub-heading">
+      <h2 id="pub-title">Publications</h2>
+      <a href="https://scholar.google.com/citations?user=TrzvK3gAAAAJ&amp;hl=en">Google Scholar</a>
+    </div>
+    <div id="filters" hidden>
+      <div class="filter-list" role="group" aria-label="Filter publications by research theme">
+        <button type="button" data-topic="all" aria-pressed="true">All work</button>
+        <button type="button" data-topic="materials" aria-pressed="false">Soft materials</button>
+        <button type="button" data-topic="biohybrid" aria-pressed="false">Biohybrid actuation</button>
+        <button type="button" data-topic="devices" aria-pressed="false">Devices and models</button>
+      </div>
+      <p id="result" role="status"></p>
+    </div>
+    <p class="note">Some papers span more than one theme. Author lists are abbreviated where indicated.</p>
+    <div class="year-group accepted">
+      <h3>Accepted</h3>
+      <ol class="publications">
+        <li data-themes="devices"><span class="authors"><strong>Wu, L.</strong>; Naghavi Zadeh, M.; Drake, M. J.; Garrad, M.; Conn, A.; Rossiter, J.</span><span class="paper-title">Active soft sling for female stress urinary incontinence and a modular benchtop simulator for functional validation</span><em>Device</em> · Accepted · <a href="https://data.bris.ac.uk/data/dataset/lwifc2gk8wm1ybxxfnc2wgm3">Research data</a></li>
+      </ol>
+    </div>
+    <div class="year-group">
+      <h3>2026</h3>
+      <ol class="publications">
+        <li data-themes="materials devices"><span class="authors">Yue, T.; <strong>Wu, L.</strong>; Lee, L. Y.; Liang, G.; Bloomfield-Gadêlha, H.; Rossiter, J.</span><a class="paper-title" href="https://doi.org/10.1038/s41467-026-80347-5">Super-lubricated suction for stable and flexible joints inspired by human shoulder</a><em>Nature Communications</em> · 2026 · Journal</li>
+        <li data-themes="devices"><span class="authors">Naghavi Zadeh, M.; <strong>Wu, L.</strong>; et al.</span><a class="paper-title" href="https://doi.org/10.1109/RoboSoft67810.2026.11522823">An implantable soft robotic concept and simulator for female stress urinary incontinence treatment</a><em>IEEE RoboSoft</em> · 2026 · Conference</li>
+        <li data-themes="materials"><span class="authors"><strong>Wu, L.</strong>; Chen, Y.; Yue, T.; He, L.; Rossiter, J.</span><a class="paper-title" href="https://doi.org/10.1109/RoboSoft67810.2026.11522912">3D-Printed highly entangled hydrogels for strong, fast and fatigue-resistant soft hydraulic actuators</a><em>IEEE RoboSoft</em> · 2026 · Conference</li>
+        <li data-themes="materials biohybrid"><span class="authors"><strong>Wu, L.</strong>; Huang, X.; et al.</span><a class="paper-title" href="https://doi.org/10.1098/rsfs.2025.0053">Dual-photoresponsive elastomer nanofibres enhanced myofibre hybrid for skeletal muscle actuation</a><em>Interface Focus</em> · 2026 · Journal</li>
+        <li data-themes="materials"><span class="authors">Li, Z.; <strong>Wu, L.</strong>; Rossiter, J.</span><a class="paper-title" href="https://doi.org/10.1098/rsfs.2025.0049">Stretchable and conductive PAAm@PPy hydrogels with low hysteresis for strain sensing</a><em>Interface Focus</em> · 2026 · Journal</li>
+        <li data-themes="devices"><span class="authors">Durkin, N.; et al. (including <strong>Wu, L.</strong>)</span><a class="paper-title" href="https://doi.org/10.1038/s41587-026-03043-1">Functional integration of an autologous engineered esophagus in a large-animal model</a><em>Nature Biotechnology</em> · 2026 · Journal</li>
+        <li data-themes="materials biohybrid"><span class="authors">Zhao, S.; <strong>Wu, L.</strong>; et al.</span><a class="paper-title" href="https://doi.org/10.1016/j.biomaterials.2025.123701">A digitally programmable 3D microenvironment directs satellite cell function</a><em>Biomaterials</em> · 2026 · Journal<span class="note">First published online in 2025.</span></li>
+        <li data-themes="materials devices"><span class="authors">Maughan, E. F.; <strong>Wu, L.</strong>; et al.</span><a class="paper-title" href="https://doi.org/10.1002/adfm.202513861">A Bespoke Programmable Interpenetrating Elastomer Network Composite Laryngeal Stent for Expedited Paediatric Laryngotracheal Reconstruction</a><em>Advanced Functional Materials</em> · 2026 · Journal<span class="note">First published online in 2025.</span></li>
+        <li data-themes="devices"><span class="authors">Gabrie, J.; Lee, C.; <strong>Wu, L.</strong>; et al.</span><a class="paper-title" href="https://doi.org/10.1177/21695172251404160">Systematic Review: Sterilization Techniques for Emerging Soft Robotics Used in Health Care Applications</a><em>Soft Robotics</em> · 2026 · Review<span class="note">Volume 13(4), 543–554. First published online in 2025.</span></li>
+      </ol>
+    </div>
+    <div class="year-group">
+      <h3>2025</h3>
+      <ol class="publications">
+        <li data-themes="materials devices"><span class="authors">Chang, J.; et al. (including <strong>Wu, L.</strong>)</span><a class="paper-title" href="https://doi.org/10.1126/sciadv.adl2741">Piezoelectric nanofiber–based intelligent hearing system</a><em>Science Advances</em> · 2025 · Journal</li>
+      </ol>
+    </div>
+    <div class="year-group">
+      <h3>2024</h3>
+      <ol class="publications">
+        <li data-themes="materials"><span class="authors"><strong>Wu, L.</strong>; Huang, X.; et al.</span><a class="paper-title" href="https://doi.org/10.1021/acsami.4c00486">Tunable Light-Responsive Polyurethane-urea Elastomer Driven by Photochemical and Photothermal Coupling Mechanism</a><em>ACS Applied Materials &amp; Interfaces</em> · 2024 · Journal</li>
+        <li data-themes="devices"><span class="authors">Shigeta, Y.; et al. (including <strong>Wu, L.</strong>)</span><a class="paper-title" href="https://doi.org/10.1007/s00383-023-05591-y">Stomach engineering: region-specific characterization of the decellularized porcine stomach</a><em>Pediatric Surgery International</em> · 2024 · Journal<span class="note">First published online in 2023.</span></li>
+      </ol>
+    </div>
+    <div class="year-group">
+      <h3>2023</h3>
+      <ol class="publications">
+        <li data-themes="biohybrid"><span class="authors">Zhao, S.; Chen, J.; <strong>Wu, L.</strong>; et al.</span><a class="paper-title" href="https://doi.org/10.3390/ijms241411520">Induced Pluripotent Stem Cells for Tissue-Engineered Skeletal Muscles</a><em>International Journal of Molecular Sciences</em> · 2023 · Journal</li>
+        <li data-themes="biohybrid materials"><span class="authors">Cheesbrough, A.; Harley, P.; Riccio, F.; <strong>Wu, L.</strong>; Song, W.; Lieberam, I.</span><a class="paper-title" href="https://doi.org/10.1088/1758-5090/acf39e">A scalable human iPSC-based neuromuscular disease model on suspended biobased elastomer nanofiber scaffolds</a><em>Biofabrication</em> · 2023 · Journal</li>
+      </ol>
+    </div>
+    <div class="year-group">
+      <h3>2020</h3>
+      <ol class="publications">
+        <li data-themes="materials"><span class="authors">Yiming, B.; <strong>Wu, L.</strong>; et al.</span><a class="paper-title" href="https://doi.org/10.1002/adfm.201909473">Highly Stretchable Bilayer Lattice Structures That Elongate via In-Plane Deformation</a><em>Advanced Functional Materials</em> · 2020 · Journal</li>
+      </ol>
+    </div>
+    <div class="year-group">
+      <h3>2019</h3>
+      <ol class="publications">
+        <li data-themes="materials"><span class="authors">Yin, T.; <strong>Wu, L.</strong>; et al.</span><a class="paper-title" href="https://doi.org/10.1002/polb.24781">Ultrastretchable and conductive core-sheath hydrogel fibers with multifunctionality</a><em>Journal of Polymer Science Part B: Polymer Physics</em> · 2019 · Journal</li>
+        <li data-themes="materials"><span class="authors">Hu, X.; Nian, G.; Liang, X.; <strong>Wu, L.</strong>; et al.</span><a class="paper-title" href="https://doi.org/10.1021/acsami.8b20937">Adhesive Tough Magnetic Hydrogels with High Fe3O4 Content</a><em>ACS Applied Materials &amp; Interfaces</em> · 2019 · Journal</li>
+      </ol>
+    </div>
+    <div class="year-group">
+      <h3>2018</h3>
+      <ol class="publications">
+        <li data-themes="materials"><span class="authors"><strong>Wu, L.</strong>; Mao, G.; Nian, G.; Xiang, Y.; Qian, J.; Qu, S.</span><a class="paper-title" href="https://doi.org/10.1039/c8sm00678d">Mechanical characterization and modeling of sponge-reinforced hydrogel composites under compression</a><em>Soft Matter</em> · 2018 · Journal</li>
+        <li data-themes="materials"><span class="authors">Mao, G.; <strong>Wu, L.</strong>; Fu, Y.; Liu, J.; Qu, S.</span><a class="paper-title" href="https://doi.org/10.1063/1.5021028">Voltage-controlled radial wrinkles of a trumpet-like dielectric elastomer structure</a><em>AIP Advances</em> · 2018 · Journal</li>
+        <li data-themes="materials devices"><span class="authors">Mao, G.; <strong>Wu, L.</strong>; et al.</span><a class="paper-title" href="https://doi.org/10.1109/TMECH.2018.2864252">Design and Characterization of a Soft Dielectric Elastomer Peristaltic Pump Driven by Electromechanical Load</a><em>IEEE/ASME Transactions on Mechatronics</em> · 2018 · Journal</li>
+      </ol>
+    </div>
+    <div class="year-group">
+      <h3>2017</h3>
+      <ol class="publications">
+        <li data-themes="materials"><span class="authors">Mao, G.; <strong>Wu, L.</strong>; Liang, X.; Qu, S.</span><a class="paper-title" href="https://doi.org/10.1115/1.4037833">Morphology of voltage-triggered ordered wrinkles of a dielectric elastomer sheet</a><em>Journal of Applied Mechanics</em> · 2017 · Journal</li>
+      </ol>
+    </div>
+    <button id="more" type="button" hidden></button>
+  </section>
 
-<section id="publications">
-  <h2>Publications</h2>
-  <p>Journal articles and conference papers, listed by publication year. Author lists are abbreviated where indicated; follow the title to the publisher’s record.</p>
-<h3 class="year">2026</h3><ol class="publications">
-<li><span class="authors">Naghavi Zadeh, M.; <strong>Wu, L.</strong>; et al.</span><a class="paper-title" href="https://doi.org/10.1109/RoboSoft67810.2026.11522823">An implantable soft robotic concept and simulator for female stress urinary incontinence treatment</a><em>IEEE RoboSoft</em> · 2026 · Conference</li>
-<li><span class="authors"><strong>Wu, L.</strong>; Chen, Y.; Yue, T.; He, L.; Rossiter, J.</span><a class="paper-title" href="https://doi.org/10.1109/RoboSoft67810.2026.11522912">3D-Printed highly entangled hydrogels for strong, fast and fatigue-resistant soft hydraulic actuators</a><em>IEEE RoboSoft</em> · 2026 · Conference</li>
-<li><span class="authors"><strong>Wu, L.</strong>; Huang, X.; et al.</span><a class="paper-title" href="https://doi.org/10.1098/rsfs.2025.0053">Dual-photoresponsive elastomer nanofibres enhanced myofibre hybrid for skeletal muscle actuation</a><em>Interface Focus</em> · 2026 · Journal</li>
-<li><span class="authors">Li, Z.; <strong>Wu, L.</strong>; Rossiter, J.</span><a class="paper-title" href="https://doi.org/10.1098/rsfs.2025.0049">Stretchable and conductive PAAm@PPy hydrogels with low hysteresis for strain sensing</a><em>Interface Focus</em> · 2026 · Journal</li>
-<li><span class="authors">Durkin, N.; et al. (including <strong>Wu, L.</strong>)</span><a class="paper-title" href="https://doi.org/10.1038/s41587-026-03043-1">Functional integration of an autologous engineered esophagus in a large-animal model</a><em>Nature Biotechnology</em> · 2026 · Journal</li>
-<li><span class="authors">Zhao, S.; <strong>Wu, L.</strong>; et al.</span><a class="paper-title" href="https://doi.org/10.1016/j.biomaterials.2025.123701">A digitally programmable 3D microenvironment directs satellite cell function</a><em>Biomaterials</em> · 2026 · Journal<span class="note">First published online in 2025.</span></li>
-<li><span class="authors">Maughan, E. F.; <strong>Wu, L.</strong>; et al.</span><a class="paper-title" href="https://doi.org/10.1002/adfm.202513861">A Bespoke Programmable Interpenetrating Elastomer Network Composite Laryngeal Stent for Expedited Paediatric Laryngotracheal Reconstruction</a><em>Advanced Functional Materials</em> · 2026 · Journal<span class="note">First published online in 2025.</span></li>
-<li><span class="authors">Gabrie, J.; Lee, C.; <strong>Wu, L.</strong>; et al.</span><a class="paper-title" href="https://doi.org/10.1177/21695172251404160">Systematic Review: Sterilization Techniques for Emerging Soft Robotics Used in Health Care Applications</a><em>Soft Robotics</em> · 2026 · Review<span class="note">Volume 13(4), 543–554. First published online in 2025.</span></li>
-</ol>
-<h3 class="year">2025</h3><ol class="publications">
+  <section id="about" class="band" aria-labelledby="about-title">
+    <div class="wrap block about">
+      <div>
+        <p class="kicker">About</p>
+        <h2 id="about-title">Lei Wu <span lang="zh">伍磊</span></h2>
+        <p>Research Associate<br>SoftLab · Bristol Robotics Laboratory<br>University of Bristol</p>
+        <div class="links"><a href="https://research-information.bris.ac.uk/en/persons/lei-wu/">University profile</a><a href="https://orcid.org/0000-0002-0268-6304">ORCID</a></div>
+      </div>
+      <div>
+        <p>I start by asking what a tissue needs to do. A shoulder must stay stable as it turns. A child’s airway needs support against collapse while still having room to grow. I design soft devices to support these functions and build physical models to measure how much assistance they provide.</p>
+        <p>My training in solid mechanics at Zhejiang University led me to study how polymers deform under load. During my PhD at UCL, I developed light-responsive polyurethanes and nanofibre scaffolds for biohybrid actuators. I went on to work on medical devices for the airway.</p>
+        <p>At Bristol, I work with Professor Jonathan Rossiter on hydrogels, artificial muscles and tissue models. My next goal is to connect engineered muscle to a robotic joint through a compliant tendon and measure how much work each contraction delivers to an external load.</p>
+        <div class="links"><a href="#background">Experience and education</a><a href="#honours">Awards and recognition</a></div>
+      </div>
+    </div>
+  </section>
 
-<li><span class="authors">Chang, J.; et al. (including <strong>Wu, L.</strong>)</span><a class="paper-title" href="https://doi.org/10.1126/sciadv.adl2741">Piezoelectric nanofiber–based intelligent hearing system</a><em>Science Advances</em> · 2025 · Journal</li>
-</ol>
-<h3 class="year">2024</h3><ol class="publications">
-<li><span class="authors"><strong>Wu, L.</strong>; Huang, X.; et al.</span><a class="paper-title" href="https://doi.org/10.1021/acsami.4c00486">Tunable Light-Responsive Polyurethane-urea Elastomer Driven by Photochemical and Photothermal Coupling Mechanism</a><em>ACS Applied Materials &amp; Interfaces</em> · 2024 · Journal</li>
-<li><span class="authors">Shigeta, Y.; et al. (including <strong>Wu, L.</strong>)</span><a class="paper-title" href="https://doi.org/10.1007/s00383-023-05591-y">Stomach engineering: region-specific characterization of the decellularized porcine stomach</a><em>Pediatric Surgery International</em> · 2024 · Journal<span class="note">First published online in 2023.</span></li>
-</ol>
-<h3 class="year">2023</h3><ol class="publications">
-<li><span class="authors">Zhao, S.; Chen, J.; <strong>Wu, L.</strong>; et al.</span><a class="paper-title" href="https://doi.org/10.3390/ijms241411520">Induced Pluripotent Stem Cells for Tissue-Engineered Skeletal Muscles</a><em>International Journal of Molecular Sciences</em> · 2023 · Journal</li>
-<li><span class="authors">Cheesbrough, A.; Harley, P.; Riccio, F.; <strong>Wu, L.</strong>; Song, W.; Lieberam, I.</span><a class="paper-title" href="https://doi.org/10.1088/1758-5090/acf39e">A scalable human iPSC-based neuromuscular disease model on suspended biobased elastomer nanofiber scaffolds</a><em>Biofabrication</em> · 2023 · Journal</li>
-</ol>
-<h3 class="year">2020</h3><ol class="publications">
-<li><span class="authors">Yiming, B.; <strong>Wu, L.</strong>; et al.</span><a class="paper-title" href="https://doi.org/10.1002/adfm.201909473">Highly Stretchable Bilayer Lattice Structures That Elongate via In-Plane Deformation</a><em>Advanced Functional Materials</em> · 2020 · Journal</li>
-</ol>
-<h3 class="year">2019</h3><ol class="publications">
-<li><span class="authors">Yin, T.; <strong>Wu, L.</strong>; et al.</span><a class="paper-title" href="https://doi.org/10.1002/polb.24781">Ultrastretchable and conductive core-sheath hydrogel fibers with multifunctionality</a><em>Journal of Polymer Science Part B: Polymer Physics</em> · 2019 · Journal</li>
-<li><span class="authors">Hu, X.; Nian, G.; Liang, X.; <strong>Wu, L.</strong>; et al.</span><a class="paper-title" href="https://doi.org/10.1021/acsami.8b20937">Adhesive Tough Magnetic Hydrogels with High Fe3O4 Content</a><em>ACS Applied Materials &amp; Interfaces</em> · 2019 · Journal</li>
-</ol>
-<h3 class="year">2018</h3><ol class="publications">
-<li><span class="authors"><strong>Wu, L.</strong>; Mao, G.; Nian, G.; Xiang, Y.; Qian, J.; Qu, S.</span><a class="paper-title" href="https://doi.org/10.1039/c8sm00678d">Mechanical characterization and modeling of sponge-reinforced hydrogel composites under compression</a><em>Soft Matter</em> · 2018 · Journal</li>
-<li><span class="authors">Mao, G.; <strong>Wu, L.</strong>; Fu, Y.; Liu, J.; Qu, S.</span><a class="paper-title" href="https://doi.org/10.1063/1.5021028">Voltage-controlled radial wrinkles of a trumpet-like dielectric elastomer structure</a><em>AIP Advances</em> · 2018 · Journal</li>
-<li><span class="authors">Mao, G.; <strong>Wu, L.</strong>; et al.</span><a class="paper-title" href="https://doi.org/10.1109/TMECH.2018.2864252">Design and Characterization of a Soft Dielectric Elastomer Peristaltic Pump Driven by Electromechanical Load</a><em>IEEE/ASME Transactions on Mechatronics</em> · 2018 · Journal</li>
-</ol>
-<h3 class="year">2017</h3><ol class="publications">
-<li><span class="authors">Mao, G.; <strong>Wu, L.</strong>; Liang, X.; Qu, S.</span><a class="paper-title" href="https://doi.org/10.1115/1.4037833">Morphology of voltage-triggered ordered wrinkles of a dielectric elastomer sheet</a><em>Journal of Applied Mechanics</em> · 2017 · Journal</li>
-</ol>
-</section>
-<section id="background">
-  <p class="eyebrow">Background</p>
+<section id="background" class="wrap block">
+  <p class="kicker">Background</p>
   <h2>Research experience and education</h2>
   <div class="background-grid">
     <div><h3>Research appointments</h3>
       <dl class="experience">
-        <dt>University of Bristol</dt><dd>Research Associate · April 2024–present<br>School of Engineering Mathematics and Technology; SoftLab, Bristol Robotics Laboratory.<br>Working with Professor Jonathan Rossiter.</dd>
+        <dt>University of Bristol</dt><dd>Research Associate · April 2024–present<br>School of Engineering Mathematics and Technology<br>SoftLab, Bristol Robotics Laboratory.<br>Working with Professor Jonathan Rossiter.</dd>
         <dt>University College London</dt><dd>Research Fellow in Medical Engineering · September 2023–April 2024<br>Research Assistant in Medical Engineering · March–September 2023<br>Wellcome-funded research on an intratracheal valve for intractable aspiration.</dd>
         <dt>Hokkaido University</dt><dd>Research internship · September 2018–January 2019<br>Hydrogel composites with Professor Jian Ping Gong.</dd>
       </dl>
     </div>
     <div><h3>Education</h3>
       <dl class="experience">
-        <dt>University College London</dt><dd>PhD in Biomaterials and Medical Engineering · September 2019–September 2023<br>Thesis: <em>Photo-responsive Polyurethane for Soft Biohybrid Actuators</em>.<br>Supervisor: Professor Wenhui Song.</dd>
-        <dt>Zhejiang University</dt><dd>Master’s degree in Solid Mechanics · September 2016–June 2019<br>Research on the mechanics and applications of intelligent soft materials.<br>Supervisor: Professor Shaoxing Qu.</dd>
+        <dt>University College London</dt><dd>PhD in Biomaterials and Medical Engineering · September 2019–September 2023<br><em>Photo-responsive Polyurethane for Soft Biohybrid Actuators</em>.<br>Supervised by Professor Wenhui Song.</dd>
+        <dt>Zhejiang University</dt><dd>Master’s degree in Solid Mechanics · September 2016–June 2019<br>Research on the mechanics and applications of intelligent soft materials.<br>Supervised by Professor Shaoxing Qu.</dd>
         <dt>Dalian University of Technology</dt><dd>BEng in Engineering Mechanics · September 2012–June 2016</dd>
       </dl>
     </div>
   </div>
-  <h3>Research programmes</h3>
+  <h3>Funded research programmes</h3>
   <p>At Bristol, I contributed as a researcher to EPSRC emPOWER from April 2024 to February 2026 and have worked within the EPSRC VIVO Hub since March 2026. My earlier UCL research was supported through EPSRC SoRo for Health and Wellcome-funded medical engineering.</p>
-  <h3>Collaboration and doctoral supervision</h3>
-  <p>I co-supervise doctoral researcher Yige Chen alongside Professors Jonathan Rossiter and James Armstrong, providing guidance on biomaterials and biohybrid robotics. My collaborative work connects material fabrication and mechanical characterisation with robotic design and biomedical evaluation.</p>
+  <h3>Teaching and supervision</h3>
+  <p>I co-supervise doctoral researcher Yige Chen alongside Professors Jonathan Rossiter and James Armstrong, providing guidance on biomaterials and biohybrid robotics. At UCL, I co-supervised undergraduate and master’s research projects and trained students in mechanical testing, 3D printing and electrospinning. I also supported problem classes and marking as a teaching assistant in materials mechanics at Zhejiang University.</p>
   <h3>Experimental and computational expertise</h3>
-  <p>Polymer and hydrogel fabrication; electrospinning; DLP and 3D printing; mechanical and actuator characterisation; material–cell integration; and finite-element modelling. I use these methods to connect material mechanisms with measurable device function.</p>
+  <p>I combine polymer and hydrogel fabrication, electrospinning and 3D printing with mechanical testing and finite-element modelling. I use digital light processing to shape hydrogels, then test how material properties affect actuator performance.</p>
 </section>
 
-<section id="honours" aria-labelledby="honours-title">
-  <p class="eyebrow">Honours &amp; scholarships</p>
+<section id="honours" class="wrap block" aria-labelledby="honours-title">
+  <p class="kicker">Honours &amp; scholarships</p>
   <h2 id="honours-title">Awards and recognition</h2>
   <div class="card">
-    <p class="eyebrow">University College London · 2019–2022</p>
+    <p class="kicker">University College London · 2019–2022</p>
     <h3>Fully funded PhD scholarship</h3>
     <p>Awarded the UCL Graduate Research Scholarship (GRS) and UCL Overseas Research Scholarship (ORS) to support my doctoral research in biomaterials and medical engineering.</p>
   </div>
@@ -208,20 +293,26 @@
   </dl>
 </section>
 
-<section id="contact">
-  <p class="eyebrow">Contact</p>
-  <h2>Research enquiries and collaboration</h2>
-  <p>I welcome discussions on soft material mechanics, hydrogel actuators, biohybrid systems and biomedical soft robotics.</p>
-  <p>SoftLab · Bristol Robotics Laboratory · University of Bristol</p>
-  <p>Email: <a href="mailto:lei.wu@bristol.ac.uk">lei.wu@bristol.ac.uk</a></p>
-  <p><a href="https://research-information.bris.ac.uk/en/persons/lei-wu/">University of Bristol profile</a> · <a href="https://uk.linkedin.com/in/lei-wu-a367b21a4">LinkedIn</a> · <a href="https://orcid.org/0000-0002-0268-6304">ORCID</a> · <a href="https://github.com/Lei-Wu-brl">GitHub</a></p>
-  <p>Website: <a href="https://www.softbiox.org">www.softbiox.org</a></p>
+<section id="contact" aria-labelledby="contact-title">
+  <div class="wrap block about">
+    <div>
+      <p class="kicker">Contact</p>
+      <h2 id="contact-title">Research enquiries<br>and collaboration</h2>
+    </div>
+    <div>
+      <p>I welcome enquiries about artificial muscles, engineered muscle–tendon systems and ways to measure how devices support human tissues.</p>
+      <a class="email" href="mailto:lei.wu@bristol.ac.uk">lei.wu@bristol.ac.uk</a>
+      <div class="links">
+        <a href="https://research-information.bris.ac.uk/en/persons/lei-wu/">University of Bristol</a>
+        <a href="https://uk.linkedin.com/in/lei-wu-a367b21a4">LinkedIn</a>
+        <a href="https://orcid.org/0000-0002-0268-6304">ORCID</a>
+        <a href="https://github.com/Lei-Wu-brl">GitHub</a>
+        <a href="https://scholar.google.com/citations?user=TrzvK3gAAAAJ&amp;hl=en">Google Scholar</a>
+      </div>
+    </div>
+  </div>
 </section>
-
 </main>
-<footer>
-  © 2026 Lei Wu · SoftBioX.
-</footer>
-
+<footer><div class="wrap"><span>© 2026 Lei Wu · SoftBioX</span><a href="#main">Back to top</a></div></footer>
 </body>
 </html>
