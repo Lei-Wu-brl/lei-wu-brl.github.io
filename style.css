@@ -12,7 +12,7 @@ body{margin:0;font:1rem/1.59 var(--sans);-webkit-font-smoothing:antialiased}
 h1,h2,h3,p,ol,dl,dd,figure,button{margin:0}
 h1,h2,h3{font-weight:400;text-wrap:balance}
 h1,h2,.year-group h3{font-family:var(--serif);letter-spacing:-.04em}
-h1{font-size:clamp(2.3rem,4.37vw,3.95rem);line-height:1.055;letter-spacing:-.045em;margin:1.48rem 0 1.35rem}
+h1{font-size:min(4vw,3.5rem);line-height:1.055;letter-spacing:-.045em;margin:1.48rem 0 1.35rem}
 h1 span,h1 em{display:block;font-style:normal}
 h2{font-size:clamp(2.1rem,3.4vw,3.12rem);line-height:1.08}
 h3{font-size:1.32rem;font-weight:600;line-height:1.22;letter-spacing:-.023em}
@@ -167,7 +167,7 @@ dialog p{padding:1rem 1.3rem 1.25rem;line-height:1.45}
 body:has(dialog[open]){overflow:hidden}
 @media(min-width:901px) and (max-width:1170px){
  .identity{display:block}.identity strong{margin-bottom:.35rem}.identity strong::after{display:none}
- .hero-grid{gap:3.5%}h1{font-size:4.28vw}
+ .hero-grid{gap:3.5%}
  .film img{aspect-ratio:1.14}
  .intro>p{font-size:1rem}
  .themes p{padding-right:.35rem}
@@ -185,7 +185,7 @@ body:has(dialog[open]){overflow:hidden}
  .section-top{gap:.9rem}
  .hero-grid,.block{padding-block:2.9rem}
  .intro>p{max-width:39rem}
- h1{font-size:clamp(2rem,8.7vw,4rem);margin:1.12rem 0}
+ h1{font-size:min(8.5vw,3.75rem);margin:1.12rem 0}
  .themes{margin-top:1.85rem;row-gap:2.6rem}
  .themes article{display:grid;grid-template-columns:40% 1fr;gap:.9rem 1.5rem;align-content:start}
  .themes figure{grid-column:1;grid-row:1/5}
