@@ -71,25 +71,35 @@
   navigate();
 })();
 
-
-
-for(const button of document.querySelectorAll('button[data-movie]')){
- const modal=document.getElementById('demo-'+button.dataset.movie);
- const video=modal.querySelector('video');
- if(!modal.showModal)continue;
- button.hidden=false;
- const film=button.closest('figure');
- if(film){
-  film.classList.add('ready');
-  film.querySelector('img').addEventListener('click',()=>button.click());
- }
- button.addEventListener('click',()=>{
-  modal.showModal();
-  video.currentTime=0;
-  video.play().catch(()=>{});
- });
- modal.addEventListener('click',e=>{
-  if(e.target===modal){const b=modal.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)modal.close();}
- });
- modal.addEventListener('close',()=>{video.pause();button.focus({preventScroll:true});});
+// A film can be opened from both a photograph and the paper it illustrates.
+for (const modal of document.querySelectorAll('dialog[id^="demo-"]')) {
+  const video = modal.querySelector('video');
+  if (!video || !modal.showModal) continue;
+  const key = modal.id.slice(5);
+  let trigger;
+  for (const button of document.querySelectorAll(`button[data-movie="${key}"]`)) {
+    button.hidden = false;
+    const film = button.closest('figure');
+    if (film) {
+      film.classList.add('ready');
+      film.querySelector('img').addEventListener('click', () => button.click());
+    }
+    button.addEventListener('click', () => {
+      trigger = button;
+      modal.showModal();
+      video.currentTime = 0;
+      // Native controls stay available when the browser requires another tap.
+      video.play().catch(() => {});
+    });
+  }
+  modal.addEventListener('click', e => {
+    if (e.target !== modal) return;
+    const b = modal.getBoundingClientRect();
+    if (e.clientX < b.left || e.clientX > b.right || e.clientY < b.top || e.clientY > b.bottom) modal.close();
+  });
+  modal.addEventListener('close', () => {
+    video.pause();
+    trigger?.focus({ preventScroll: true });
+    trigger = null;
+  });
 }
